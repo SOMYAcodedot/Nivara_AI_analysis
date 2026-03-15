@@ -1,0 +1,167 @@
+{
+    "mood_summary": {
+      "period_days": 30,
+      "total_entries": 7,
+      "average_mood": 5.6,
+      "dominant_emotion": "hopeful",
+      "stress_level": "Low",
+      "stress_percentage": 14.3,
+      "weekly_variation": 1.8,
+      "mood_stability_index": 60,
+      "emotional_variance": 1.8
+    },
+  
+    "mood_trend": {
+      "period_days": 30,
+      "data_points": 2,
+      "trend_data": [
+        {
+          "date": "2026-03-02",
+          "mood_score": 4.7,
+          "entries": 3
+        },
+        {
+          "date": "2026-03-03",
+          "mood_score": 6.2,
+          "entries": 4
+        }
+      ]
+    },
+  
+    "emotion_distribution": {
+      "period_days": 30,
+      "total_entries": 7,
+      "distribution": [
+        {
+          "emotion": "hopeful",
+          "count": 2,
+          "percentage": 28.6
+        },
+        {
+          "emotion": "stressed",
+          "count": 1,
+          "percentage": 14.3
+        },
+        {
+          "emotion": "neutral",
+          "count": 1,
+          "percentage": 14.3
+        },
+        {
+          "emotion": "excited",
+          "count": 1,
+          "percentage": 14.3
+        },
+        {
+          "emotion": "content",
+          "count": 1,
+          "percentage": 14.3
+        },
+        {
+          "emotion": "calm",
+          "count": 1,
+          "percentage": 14.3
+        }
+      ],
+      "category_breakdown": {
+        "positive": 71.4,
+        "negative": 14.3,
+        "neutral": 14.3
+      }
+    },
+  
+    "stress_analysis": {
+      "period_days": 30,
+      "weekly_stress_data": [
+        {
+          "week_start": "2026-03-02",
+          "total_entries": 7,
+          "stress_emotion_count": 1,
+          "stress_percentage": 14.3,
+          "journal_stress_score": 0,
+          "avg_mood": 5.6
+        }
+      ],
+      "top_stress_keywords": []
+    },
+  
+    "recent_mood_entries": {
+      "period_days": 30,
+      "count": 9,
+      "entries": [
+        {
+          "mood_score": 7,
+          "emotion_type": "calm",
+          "journal_text": "Feeling Calm",
+          "entry_date": "2026-03-03"
+        },
+        {
+          "mood_score": 7,
+          "emotion_type": "calm",
+          "journal_text": "Feeling Calm",
+          "entry_date": "2026-03-03"
+        },
+        {
+          "mood_score": 3,
+          "emotion_type": "neutral",
+          "journal_text": "Neutral",
+          "entry_date": "2026-03-03"
+        },
+        {
+          "mood_score": 9,
+          "emotion_type": "hopeful",
+          "journal_text": "Very Excited",
+          "entry_date": "2026-03-03"
+        },
+        {
+          "mood_score": 6,
+          "emotion_type": "excited",
+          "journal_text": "Feeling excited",
+          "entry_date": "2026-03-03"
+        },
+        {
+          "mood_score": 7,
+          "emotion_type": "calm",
+          "journal_text": "",
+          "entry_date": "2026-03-03"
+        },
+        {
+          "mood_score": 5,
+          "emotion_type": "content",
+          "journal_text": "",
+          "entry_date": "2026-03-02"
+        },
+        {
+          "mood_score": 5,
+          "emotion_type": "hopeful",
+          "journal_text": "",
+          "entry_date": "2026-03-02"
+        },
+        {
+          "mood_score": 4,
+          "emotion_type": "stressed",
+          "journal_text": "",
+          "entry_date": "2026-03-02"
+        }
+      ]
+    },
+  
+    "cycle_status": {
+      "cycle_day": 4,
+      "cycle_phase": "menstrual",
+      "phase_display": "Menstrual Phase",
+      "phase_description": "Your body is shedding the uterine lining. Rest and gentle self-care are recommended.",
+      "energy_level": "low",
+      "hormone_status": "Low estrogen and progesterone",
+      "days_until_next_period": 25,
+      "predicted_next_period": "2026-03-29",
+      "pms_window": false,
+      "fertile_window": {
+        "fertile_window_start": "2026-03-09",
+        "fertile_window_end": "2026-03-15",
+        "ovulation_date": "2026-03-14",
+        "ovulation_day_in_cycle": 14
+      },
+      "is_fertile_today": false
+    }
+  }
